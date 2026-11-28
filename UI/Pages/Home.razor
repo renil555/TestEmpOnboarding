@@ -29,7 +29,7 @@
             <MudTd DataLabel="Last Name">@context.LastName</MudTd>
             <MudTd DataLabel="Department">@context.Department</MudTd>
             <MudTd DataLabel="Email">@context.Email</MudTd>
-            <MudTd DataLabel="DOB">@context.DateOfBrith.Value.ToShortDateString()</MudTd>
+            <MudTd DataLabel="DOB">@context.DateOfBirth.Value.ToShortDateString()</MudTd>
             <MudTd DataLabel="Actions">
                 <MudIconButton Variant="Variant.Filled" Color="Color.Primary" Icon="@Icons.Material.Filled.Edit" OnClick="()=> ManageEmployee(context.EmployeeId)"></MudIconButton>
                 <MudIconButton Variant="Variant.Filled" Color="Color.Error" Icon="@Icons.Material.Filled.Delete" OnClick="()=> Deleteemployee(context.EmployeeId)"></MudIconButton>

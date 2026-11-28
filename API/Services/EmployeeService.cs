@@ -24,7 +24,7 @@ namespace API.Services
                     EmployeeId = x.EmployeeId,
                     FirstName = x.FirstName,
                     LastName = x.LastName,
-                    DateOfBrith = x.DateofBirth,
+                    DateOfBirth = x.DateofBirth,
                     Department = x.Department,
                     Email = x.Email
 
@@ -49,7 +49,7 @@ namespace API.Services
                     employee.FirstName = existingEmployee.FirstName;
                     employee.LastName = existingEmployee.LastName;
                     employee.Email = existingEmployee.Email;
-                    employee.DateOfBrith = existingEmployee.DateofBirth;
+                    employee.DateOfBirth = existingEmployee.DateofBirth;
                     employee.Department = existingEmployee.Department;
                     
                 }
@@ -70,7 +70,7 @@ namespace API.Services
                 employee.EmployeeId = emp.EmployeeId;
                 employee.FirstName = emp.FirstName;
                 employee.LastName = emp.LastName;
-                employee.DateofBirth = emp.DateOfBrith.HasValue ? emp.DateOfBrith.Value : DateTime.Now;
+                employee.DateofBirth = emp.DateOfBirth.HasValue ? emp.DateOfBirth.Value : DateTime.Now;
                 employee.Department = emp.Department;
                 employee.Email = emp.Email;
                 await _employeeDbContext.EmployeeDetails.AddAsync(employee);
@@ -91,7 +91,7 @@ namespace API.Services
                 {
                     employee.FirstName = emp.FirstName;
                     employee.LastName = emp.LastName;
-                    employee.DateofBirth= emp.DateOfBrith.HasValue ? emp.DateOfBrith.Value : DateTime.Now;
+                    employee.DateofBirth= emp.DateOfBirth.HasValue ? emp.DateOfBirth.Value : DateTime.Now;
                     employee.Department= emp.Department;
                     employee.Email = emp.Email;
                     _employeeDbContext.EmployeeDetails.Update(employee);

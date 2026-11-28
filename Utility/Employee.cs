@@ -13,7 +13,7 @@ namespace Utility
         [EmailAddress(ErrorMessage = "Invalid email address")]
         public string Email { get; set; }
         [Required]
-        public DateTime? DateOfBrith { get; set; }
+        public DateTime? DateOfBirth { get; set; }
         [Required]
         public string Department { get; set; }
     }
