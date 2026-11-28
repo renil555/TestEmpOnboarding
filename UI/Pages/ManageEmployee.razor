@@ -19,7 +19,7 @@
                 <MudTextField Required="true" Label="Last Name" @bind-Value="employee.LastName" For="@(() => employee.LastName)"></MudTextField>
                 <MudTextField Required="true" Label="Department" @bind-Value="employee.Department" For="@(() => employee.Department)"></MudTextField>
                 <MudTextField Required="true" InputType="InputType.Email" Label="Email" @bind-Value="employee.Email" For="@(() => employee.Email)"></MudTextField>
-                <MudDatePicker Required="true" MaxDate="DateTime.Now" Label="DOB" @bind-Date="employee.DateOfBrith" PickerVariant="PickerVariant.Dialog" For="@(() => employee.DateOfBrith)"></MudDatePicker>
+                <MudDatePicker Required="true" MaxDate="DateTime.Now" Label="DOB" @bind-Date="employee.DateOfBirth" PickerVariant="PickerVariant.Dialog" For="@(() => employee.DateOfBirth)"></MudDatePicker>
                 <MudCardActions Class="justify-content-end">
                     <MudItem Class="d-flex py-5">
                         <MudButton OnClick="Cancel" Color="Color.Primary">Cancel</MudButton>
